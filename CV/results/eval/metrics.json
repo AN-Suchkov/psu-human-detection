@@ -1,0 +1,201 @@
+{
+ "model": "dronefreak/visdrone-yolov9t",
+ "dataset": "HERIDAL test",
+ "images": 101,
+ "persons": 337,
+ "iou_match": 0.5,
+ "iou_soft": 0.25,
+ "work_conf": 0.4,
+ "best_variant": "sahi2048",
+ "gt_size_px": {
+  "median": 66,
+  "p5": 40,
+  "p95": 109
+ },
+ "variants": {
+  "full1280": {
+   "iou50": {
+    "ap": 0.207,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.771,
+     "recall": 0.11,
+     "f1": 0.192,
+     "tp": 37,
+     "fp": 11,
+     "fn": 300
+    },
+    "best_f1": {
+     "conf": 0.054,
+     "precision": 0.36,
+     "recall": 0.318,
+     "f1": 0.338,
+     "tp": 107,
+     "fp": 190,
+     "fn": 230
+    },
+    "mean_time_s": 0.28
+   },
+   "iou25": {
+    "ap": 0.303,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.896,
+     "recall": 0.128,
+     "f1": 0.223,
+     "tp": 43,
+     "fp": 5,
+     "fn": 294
+    },
+    "best_f1": {
+     "conf": 0.107,
+     "precision": 0.586,
+     "recall": 0.323,
+     "f1": 0.417,
+     "tp": 109,
+     "fp": 77,
+     "fn": 228
+    },
+    "mean_time_s": 0.28
+   }
+  },
+  "full1920": {
+   "iou50": {
+    "ap": 0.284,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.844,
+     "recall": 0.16,
+     "f1": 0.269,
+     "tp": 54,
+     "fp": 10,
+     "fn": 283
+    },
+    "best_f1": {
+     "conf": 0.093,
+     "precision": 0.473,
+     "recall": 0.341,
+     "f1": 0.397,
+     "tp": 115,
+     "fp": 128,
+     "fn": 222
+    },
+    "mean_time_s": 0.46
+   },
+   "iou25": {
+    "ap": 0.325,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.875,
+     "recall": 0.166,
+     "f1": 0.279,
+     "tp": 56,
+     "fp": 8,
+     "fn": 281
+    },
+    "best_f1": {
+     "conf": 0.093,
+     "precision": 0.518,
+     "recall": 0.377,
+     "f1": 0.436,
+     "tp": 127,
+     "fp": 118,
+     "fn": 210
+    },
+    "mean_time_s": 0.46
+   }
+  },
+  "sahi2048": {
+   "iou50": {
+    "ap": 0.315,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.687,
+     "recall": 0.202,
+     "f1": 0.312,
+     "tp": 68,
+     "fp": 31,
+     "fn": 269
+    },
+    "best_f1": {
+     "conf": 0.118,
+     "precision": 0.395,
+     "recall": 0.409,
+     "f1": 0.402,
+     "tp": 138,
+     "fp": 211,
+     "fn": 199
+    },
+    "mean_time_s": 2.57
+   },
+   "iou25": {
+    "ap": 0.373,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.768,
+     "recall": 0.226,
+     "f1": 0.349,
+     "tp": 76,
+     "fp": 23,
+     "fn": 261
+    },
+    "best_f1": {
+     "conf": 0.118,
+     "precision": 0.438,
+     "recall": 0.457,
+     "f1": 0.447,
+     "tp": 154,
+     "fp": 198,
+     "fn": 183
+    },
+    "mean_time_s": 2.57
+   }
+  },
+  "sahi1280": {
+   "iou50": {
+    "ap": 0.223,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.6,
+     "recall": 0.187,
+     "f1": 0.285,
+     "tp": 63,
+     "fp": 42,
+     "fn": 274
+    },
+    "best_f1": {
+     "conf": 0.348,
+     "precision": 0.456,
+     "recall": 0.217,
+     "f1": 0.294,
+     "tp": 73,
+     "fp": 87,
+     "fn": 264
+    },
+    "mean_time_s": 4.13
+   },
+   "iou25": {
+    "ap": 0.255,
+    "at_work_conf": {
+     "conf": 0.4,
+     "precision": 0.61,
+     "recall": 0.19,
+     "f1": 0.29,
+     "tp": 64,
+     "fp": 41,
+     "fn": 273
+    },
+    "best_f1": {
+     "conf": 0.314,
+     "precision": 0.432,
+     "recall": 0.246,
+     "f1": 0.314,
+     "tp": 83,
+     "fp": 109,
+     "fn": 254
+    },
+    "mean_time_s": 4.13
+   }
+  }
+ }
+}
