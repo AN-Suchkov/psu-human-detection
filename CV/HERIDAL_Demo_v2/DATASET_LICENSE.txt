@@ -1,0 +1,1 @@
+HERIDAL dataset: Bozic-Stulic, Marusic, Gotovac (2019). VOC conversion: Pasi Pyrro (2021). Source: https://zenodo.org/records/5662351 . License: CC BY 3.0, https://creativecommons.org/licenses/by/3.0/ . Original test images are unchanged. Annotated outputs add detector predictions. Ultralytics source/license: https://github.com/ultralytics/ultralytics/tree/v8.4.222 (AGPL-3.0).
