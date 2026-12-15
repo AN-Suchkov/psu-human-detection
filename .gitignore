@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.demo-env/
+.DS_Store
+*.log
+CV/HERIDAL_Demo_v2/app/
+CV/HERIDAL_Demo_v2/images/
+CV/HERIDAL_Demo_v2/experiment/*.pt
+CV/HERIDAL_Demo_v2/outputs/
+CV/data/
+MATLAB/slprj/
+MATLAB/cache/
+*.slxc
+*.kicad_prl
